@@ -449,7 +449,7 @@
                     <div class="hud-chip-icon text-warning"><i class="fas fa-fire"></i></div>
                     <div class="hud-chip-content">
                         <span class="hud-chip-label">Avg Fire Power</span>
-                        <span class="hud-chip-value text-warning">82.2 MW</span>
+                        <span class="hud-chip-value text-warning">86.4 MW</span>
                     </div>
                 </div>
 
@@ -458,7 +458,7 @@
                     <div class="hud-chip-icon text-caution"><i class="fas fa-cloud-sun"></i></div>
                     <div class="hud-chip-content">
                         <span class="hud-chip-label">Diurnal Split</span>
-                        <span class="hud-chip-value">0☀️ / 24🌙</span>
+                        <span class="hud-chip-value">0☀️ / 25🌙</span>
                     </div>
                 </div>
 
@@ -467,7 +467,7 @@
                     <div class="hud-chip-icon text-success"><i class="fas fa-shield-check"></i></div>
                     <div class="hud-chip-content">
                         <span class="hud-chip-label">Confidence Verified</span>
-                        <span class="hud-chip-value text-success">18 Verified (%)</span>
+                        <span class="hud-chip-value text-success">19 Verified (%)</span>
                     </div>
                 </div>
             </div>
@@ -795,7 +795,7 @@
         }
 
         // Pop toast on load ONLY if there is a real, active unacknowledged alert, and suppress repeating across reloads in the same session
-        const initialAlert = {"alert_id": "ALT-8DE98FDC", "timestamp": "2026-11-28T19:37:22.022573+00:00", "trigger_type": "FACILITY_THERMAL_SPIKE", "severity": "CRITICAL", "detection_id": "ff39b3a87c3fb2a6", "latitude": 24.1043, "longitude": 82.6352, "facility_name": "Singrauli Coalfield", "facility_type": "mining", "distance_km": 0.5644124813503083, "frp": 91.04, "brightness": 357.66, "confidence": 87.0, "title": "Unusual Thermal Spike at Singrauli Coalfield", "description": "Severe thermal energy spike detected directly inside facility hazard perimeter (0.56 km from center of Singrauli Coalfield). Radiative power reached 91.0 MW with temperature of 357.7 K. Potential runaway combustion, reactor venting, or flare malfunction.", "channels_dispatched": ["dashboard", "log", "email", "sms"], "status": "ACTIVE", "acknowledged_at": null, "acknowledged_by": null};
+        const initialAlert = {"alert_id": "ALT-04EF9AF4", "timestamp": "2026-11-29T05:56:11.925498+00:00", "trigger_type": "FACILITY_THERMAL_SPIKE", "severity": "CRITICAL", "detection_id": "e1b42fc5d08f6928", "latitude": 22.3503, "longitude": 82.7457, "facility_name": "Korba STPP", "facility_type": "thermal_power_plant", "distance_km": 1.118597607266577, "frp": 78.92, "brightness": 338.27, "confidence": 88.8, "title": "Unusual Thermal Spike at Korba STPP", "description": "Severe thermal energy spike detected directly inside facility hazard perimeter (1.12 km from center of Korba STPP). Radiative power reached 78.9 MW with temperature of 338.3 K. Potential runaway combustion, reactor venting, or flare malfunction.", "channels_dispatched": ["dashboard", "log", "email", "sms"], "status": "ACTIVE", "acknowledged_at": null, "acknowledged_by": null};
         if (initialAlert && initialAlert.status === 'ACTIVE') {
             try {
                 // Check if already acknowledged by operator in localStorage
