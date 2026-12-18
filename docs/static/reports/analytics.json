@@ -11,41 +11,41 @@
     "counts": [
       1,
       0,
-      22,
-      5,
-      0,
+      16,
+      4,
+      1,
       0
     ],
     "percentages": [
-      3.6,
+      4.5,
       0.0,
-      78.6,
-      17.9,
-      0.0,
+      72.7,
+      18.2,
+      4.5,
       0.0
     ],
     "total_frp": [
-      131.6,
+      85.2,
       0.0,
-      2011.9,
-      173.2,
-      0.0,
+      1415.6,
+      111.4,
+      54.3,
       0.0
     ],
     "avg_frp": [
-      131.6,
+      85.2,
       0.0,
-      91.5,
-      34.6,
-      0.0,
+      88.5,
+      27.9,
+      54.3,
       0.0
     ],
     "avg_brightness": [
-      391.9,
+      352.1,
       0.0,
-      365.0,
-      341.2,
-      0.0,
+      370.0,
+      339.9,
+      368.0,
       0.0
     ],
     "colors": [
@@ -60,10 +60,10 @@
       {
         "category": "Industrial Fire",
         "count": 1,
-        "percentage": 3.6,
-        "total_frp": 131.6,
-        "avg_frp": 131.6,
-        "avg_brightness": 391.9,
+        "percentage": 4.5,
+        "total_frp": 85.2,
+        "avg_frp": 85.2,
+        "avg_brightness": 352.1,
         "color": "#e74c3c"
       },
       {
@@ -77,29 +77,29 @@
       },
       {
         "category": "Forest Fire",
-        "count": 22,
-        "percentage": 78.6,
-        "total_frp": 2011.9,
-        "avg_frp": 91.5,
-        "avg_brightness": 365.0,
+        "count": 16,
+        "percentage": 72.7,
+        "total_frp": 1415.6,
+        "avg_frp": 88.5,
+        "avg_brightness": 370.0,
         "color": "#27ae60"
       },
       {
         "category": "Agricultural Burning",
-        "count": 5,
-        "percentage": 17.9,
-        "total_frp": 173.2,
-        "avg_frp": 34.6,
-        "avg_brightness": 341.2,
+        "count": 4,
+        "percentage": 18.2,
+        "total_frp": 111.4,
+        "avg_frp": 27.9,
+        "avg_brightness": 339.9,
         "color": "#f1c40f"
       },
       {
         "category": "Mining Activity",
-        "count": 0,
-        "percentage": 0.0,
-        "total_frp": 0.0,
-        "avg_frp": 0.0,
-        "avg_brightness": 0.0,
+        "count": 1,
+        "percentage": 4.5,
+        "total_frp": 54.3,
+        "avg_frp": 54.3,
+        "avg_brightness": 368.0,
         "color": "#7f8c8d"
       },
       {
@@ -125,41 +125,41 @@
     "counts": [
       1,
       0,
-      22,
-      5,
-      0,
+      16,
+      4,
+      1,
       0
     ],
     "percentages": [
-      3.6,
+      4.5,
       0.0,
-      78.6,
-      17.9,
-      0.0,
+      72.7,
+      18.2,
+      4.5,
       0.0
     ],
     "total_frp": [
-      131.6,
+      85.2,
       0.0,
-      2011.9,
-      173.2,
-      0.0,
+      1415.6,
+      111.4,
+      54.3,
       0.0
     ],
     "avg_frp": [
-      131.6,
+      85.2,
       0.0,
-      91.5,
-      34.6,
-      0.0,
+      88.5,
+      27.9,
+      54.3,
       0.0
     ],
     "avg_brightness": [
-      391.9,
+      352.1,
       0.0,
-      365.0,
-      341.2,
-      0.0,
+      370.0,
+      339.9,
+      368.0,
       0.0
     ],
     "colors": [
@@ -174,10 +174,10 @@
       {
         "category": "Industrial Fire",
         "count": 1,
-        "percentage": 3.6,
-        "total_frp": 131.6,
-        "avg_frp": 131.6,
-        "avg_brightness": 391.9,
+        "percentage": 4.5,
+        "total_frp": 85.2,
+        "avg_frp": 85.2,
+        "avg_brightness": 352.1,
         "color": "#e74c3c"
       },
       {
@@ -191,29 +191,29 @@
       },
       {
         "category": "Forest Fire",
-        "count": 22,
-        "percentage": 78.6,
-        "total_frp": 2011.9,
-        "avg_frp": 91.5,
-        "avg_brightness": 365.0,
+        "count": 16,
+        "percentage": 72.7,
+        "total_frp": 1415.6,
+        "avg_frp": 88.5,
+        "avg_brightness": 370.0,
         "color": "#27ae60"
       },
       {
         "category": "Agricultural Burning",
-        "count": 5,
-        "percentage": 17.9,
-        "total_frp": 173.2,
-        "avg_frp": 34.6,
-        "avg_brightness": 341.2,
+        "count": 4,
+        "percentage": 18.2,
+        "total_frp": 111.4,
+        "avg_frp": 27.9,
+        "avg_brightness": 339.9,
         "color": "#f1c40f"
       },
       {
         "category": "Mining Activity",
-        "count": 0,
-        "percentage": 0.0,
-        "total_frp": 0.0,
-        "avg_frp": 0.0,
-        "avg_brightness": 0.0,
+        "count": 1,
+        "percentage": 4.5,
+        "total_frp": 54.3,
+        "avg_frp": 54.3,
+        "avg_brightness": 368.0,
         "color": "#7f8c8d"
       },
       {
@@ -229,25 +229,25 @@
   },
   "time_series": {
     "dates": [
-      "2026-12-17 00:00:00"
+      "2026-12-18 00:00:00"
     ],
     "counts": [
-      28
+      22
     ],
     "cumulative_counts": [
-      28
+      22
     ],
     "total_frp": [
-      2316.7
+      1666.6
     ],
     "avg_frp": [
-      82.7
+      75.8
     ],
     "industrial_counts": [
       1
     ],
     "vegetation_counts": [
-      27
+      20
     ],
     "hourly_labels": [
       "00:00",
@@ -280,6 +280,7 @@
       0,
       0,
       0,
+      22,
       0,
       0,
       0,
@@ -297,121 +298,137 @@
       0,
       0,
       0,
-      28,
       0,
       0
     ]
   },
   "top_facilities": [
     {
-      "name": "Jamnagar Refinery (Reliance)",
-      "facility_type": "Oil Refinery",
+      "name": "Korba Coalfield",
+      "facility_type": "Mining",
+      "fire_count": 2,
+      "count_500m": 0,
+      "count_1km": 1,
+      "count_2km": 0,
+      "count_5km": 1,
+      "min_distance_km": 0.83,
+      "max_frp": 85.2,
+      "total_frp": 145.9,
+      "latitude": 22.35,
+      "longitude": 82.7,
+      "avg_frp": 72.9,
+      "risk_level": "HIGH",
+      "risk_badge_class": "bg-warning text-dark"
+    },
+    {
+      "name": "Singrauli Coalfield",
+      "facility_type": "Mining",
       "fire_count": 1,
       "count_500m": 0,
       "count_1km": 0,
-      "count_2km": 1,
-      "count_5km": 0,
-      "min_distance_km": 1.37,
-      "max_frp": 131.6,
-      "total_frp": 131.6,
-      "latitude": 22.4707,
-      "longitude": 70.0577,
-      "avg_frp": 131.6,
-      "risk_level": "MODERATE",
-      "risk_badge_class": "bg-info text-dark"
+      "count_2km": 0,
+      "count_5km": 1,
+      "min_distance_km": 2.49,
+      "max_frp": 54.3,
+      "total_frp": 54.3,
+      "latitude": 24.0996,
+      "longitude": 82.6373,
+      "avg_frp": 54.3,
+      "risk_level": "SURVEILLANCE",
+      "risk_badge_class": "bg-secondary"
     }
   ],
   "regional": {
-    "total_detections": 28,
+    "total_detections": 22,
     "industrial_fire_count": 1,
-    "industrial_exposure_rate": 3.6,
-    "avg_frp": 82.7,
-    "peak_frp": 148.6,
-    "avg_brightness": 361.7,
-    "peak_brightness": 406.0,
-    "high_confidence_count": 19,
-    "high_confidence_rate": 67.9,
+    "industrial_exposure_rate": 4.5,
+    "avg_frp": 75.8,
+    "peak_frp": 144.9,
+    "avg_brightness": 363.6,
+    "peak_brightness": 406.3,
+    "high_confidence_count": 14,
+    "high_confidence_rate": 63.6,
     "daytime_count": 0,
-    "nighttime_count": 28,
+    "nighttime_count": 22,
     "day_percentage": 0.0,
     "quadrants": [
       {
         "region": "North-East Zone",
-        "fire_count": 9,
-        "industrial_count": 0,
-        "avg_frp": 59.1,
+        "fire_count": 6,
+        "industrial_count": 1,
+        "avg_frp": 71.1,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       },
       {
         "region": "North-West Zone",
         "fire_count": 5,
-        "industrial_count": 1,
-        "avg_frp": 115.0,
-        "dominant_type": "Forest Fire",
+        "industrial_count": 0,
+        "avg_frp": 39.9,
+        "dominant_type": "Agricultural Burning",
         "risk_status": "NORMAL"
       },
       {
         "region": "South-East Zone",
         "fire_count": 5,
         "industrial_count": 0,
-        "avg_frp": 63.7,
+        "avg_frp": 95.3,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       },
       {
         "region": "South-West Zone",
-        "fire_count": 9,
+        "fire_count": 6,
         "industrial_count": 0,
-        "avg_frp": 99.0,
+        "avg_frp": 94.0,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       }
     ]
   },
   "regional_summary": {
-    "total_detections": 28,
+    "total_detections": 22,
     "industrial_fire_count": 1,
-    "industrial_exposure_rate": 3.6,
-    "avg_frp": 82.7,
-    "peak_frp": 148.6,
-    "avg_brightness": 361.7,
-    "peak_brightness": 406.0,
-    "high_confidence_count": 19,
-    "high_confidence_rate": 67.9,
+    "industrial_exposure_rate": 4.5,
+    "avg_frp": 75.8,
+    "peak_frp": 144.9,
+    "avg_brightness": 363.6,
+    "peak_brightness": 406.3,
+    "high_confidence_count": 14,
+    "high_confidence_rate": 63.6,
     "daytime_count": 0,
-    "nighttime_count": 28,
+    "nighttime_count": 22,
     "day_percentage": 0.0,
     "quadrants": [
       {
         "region": "North-East Zone",
-        "fire_count": 9,
-        "industrial_count": 0,
-        "avg_frp": 59.1,
+        "fire_count": 6,
+        "industrial_count": 1,
+        "avg_frp": 71.1,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       },
       {
         "region": "North-West Zone",
         "fire_count": 5,
-        "industrial_count": 1,
-        "avg_frp": 115.0,
-        "dominant_type": "Forest Fire",
+        "industrial_count": 0,
+        "avg_frp": 39.9,
+        "dominant_type": "Agricultural Burning",
         "risk_status": "NORMAL"
       },
       {
         "region": "South-East Zone",
         "fire_count": 5,
         "industrial_count": 0,
-        "avg_frp": 63.7,
+        "avg_frp": 95.3,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       },
       {
         "region": "South-West Zone",
-        "fire_count": 9,
+        "fire_count": 6,
         "industrial_count": 0,
-        "avg_frp": 99.0,
+        "avg_frp": 94.0,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       }

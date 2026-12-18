@@ -449,7 +449,7 @@
                     <div class="hud-chip-icon text-warning"><i class="fas fa-fire"></i></div>
                     <div class="hud-chip-content">
                         <span class="hud-chip-label">Avg Fire Power</span>
-                        <span class="hud-chip-value text-warning">82.7 MW</span>
+                        <span class="hud-chip-value text-warning">75.8 MW</span>
                     </div>
                 </div>
 
@@ -458,7 +458,7 @@
                     <div class="hud-chip-icon text-caution"><i class="fas fa-cloud-sun"></i></div>
                     <div class="hud-chip-content">
                         <span class="hud-chip-label">Diurnal Split</span>
-                        <span class="hud-chip-value">0☀️ / 28🌙</span>
+                        <span class="hud-chip-value">0☀️ / 22🌙</span>
                     </div>
                 </div>
 
@@ -467,7 +467,7 @@
                     <div class="hud-chip-icon text-success"><i class="fas fa-shield-check"></i></div>
                     <div class="hud-chip-content">
                         <span class="hud-chip-label">Confidence Verified</span>
-                        <span class="hud-chip-value text-success">19 Verified (%)</span>
+                        <span class="hud-chip-value text-success">14 Verified (%)</span>
                     </div>
                 </div>
             </div>
@@ -795,7 +795,7 @@
         }
 
         // Pop toast on load ONLY if there is a real, active unacknowledged alert, and suppress repeating across reloads in the same session
-        const initialAlert = {"alert_id": "ALT-AB58604D", "timestamp": "2026-12-17T21:50:49.157446+00:00", "trigger_type": "FACILITY_THERMAL_SPIKE", "severity": "CRITICAL", "detection_id": "21d260d0dd9b8e86", "latitude": 22.4737, "longitude": 70.0706, "facility_name": "Jamnagar Refinery (Reliance)", "facility_type": "oil_refinery", "distance_km": 1.3668244178952433, "frp": 131.64, "brightness": 391.86, "confidence": 92.9, "title": "Unusual Thermal Spike at Jamnagar Refinery (Reliance)", "description": "Severe thermal energy spike detected directly inside facility hazard perimeter (1.37 km from center of Jamnagar Refinery (Reliance)). Radiative power reached 131.6 MW with temperature of 391.9 K. Potential runaway combustion, reactor venting, or flare malfunction.", "channels_dispatched": ["dashboard", "log", "email", "sms"], "status": "ACTIVE", "acknowledged_at": null, "acknowledged_by": null};
+        const initialAlert = {"alert_id": "ALT-409A626C", "timestamp": "2026-12-18T04:12:43.710825+00:00", "trigger_type": "FACILITY_THERMAL_SPIKE", "severity": "CRITICAL", "detection_id": "3c35cb8b7563e378", "latitude": 22.3518, "longitude": 82.7078, "facility_name": "Korba Coalfield", "facility_type": "mining", "distance_km": 0.8267538917883006, "frp": 85.22, "brightness": 352.11, "confidence": 88.5, "title": "Unusual Thermal Spike at Korba Coalfield", "description": "Severe thermal energy spike detected directly inside facility hazard perimeter (0.83 km from center of Korba Coalfield). Radiative power reached 85.2 MW with temperature of 352.1 K. Potential runaway combustion, reactor venting, or flare malfunction.", "channels_dispatched": ["dashboard", "log", "email", "sms"], "status": "ACTIVE", "acknowledged_at": null, "acknowledged_by": null};
         if (initialAlert && initialAlert.status === 'ACTIVE') {
             try {
                 // Check if already acknowledged by operator in localStorage
