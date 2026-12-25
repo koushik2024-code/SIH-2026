@@ -1,7 +1,7 @@
 {
-  "last_run_timestamp": "2026-12-25T04:53:18.982941",
-  "last_detection_datetime": "2026-12-25 04:53:00",
-  "total_detections_ingested": 10521,
-  "total_runs": 330,
+  "last_run_timestamp": "2026-12-25T13:10:32.103564",
+  "last_detection_datetime": "2026-12-25 13:10:00",
+  "total_detections_ingested": 10554,
+  "total_runs": 331,
   "status": "SUCCESS"
 }
