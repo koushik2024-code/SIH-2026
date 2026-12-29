@@ -11,40 +11,40 @@
     "counts": [
       0,
       0,
-      19,
-      6,
+      17,
+      4,
       0,
       0
     ],
     "percentages": [
       0.0,
       0.0,
-      76.0,
-      24.0,
+      81.0,
+      19.0,
       0.0,
       0.0
     ],
     "total_frp": [
       0.0,
       0.0,
-      1887.2,
-      134.1,
+      1779.4,
+      163.2,
       0.0,
       0.0
     ],
     "avg_frp": [
       0.0,
       0.0,
-      99.3,
-      22.3,
+      104.7,
+      40.8,
       0.0,
       0.0
     ],
     "avg_brightness": [
       0.0,
       0.0,
-      377.3,
-      340.8,
+      373.5,
+      362.7,
       0.0,
       0.0
     ],
@@ -77,20 +77,20 @@
       },
       {
         "category": "Forest Fire",
-        "count": 19,
-        "percentage": 76.0,
-        "total_frp": 1887.2,
-        "avg_frp": 99.3,
-        "avg_brightness": 377.3,
+        "count": 17,
+        "percentage": 81.0,
+        "total_frp": 1779.4,
+        "avg_frp": 104.7,
+        "avg_brightness": 373.5,
         "color": "#27ae60"
       },
       {
         "category": "Agricultural Burning",
-        "count": 6,
-        "percentage": 24.0,
-        "total_frp": 134.1,
-        "avg_frp": 22.3,
-        "avg_brightness": 340.8,
+        "count": 4,
+        "percentage": 19.0,
+        "total_frp": 163.2,
+        "avg_frp": 40.8,
+        "avg_brightness": 362.7,
         "color": "#f1c40f"
       },
       {
@@ -125,40 +125,40 @@
     "counts": [
       0,
       0,
-      19,
-      6,
+      17,
+      4,
       0,
       0
     ],
     "percentages": [
       0.0,
       0.0,
-      76.0,
-      24.0,
+      81.0,
+      19.0,
       0.0,
       0.0
     ],
     "total_frp": [
       0.0,
       0.0,
-      1887.2,
-      134.1,
+      1779.4,
+      163.2,
       0.0,
       0.0
     ],
     "avg_frp": [
       0.0,
       0.0,
-      99.3,
-      22.3,
+      104.7,
+      40.8,
       0.0,
       0.0
     ],
     "avg_brightness": [
       0.0,
       0.0,
-      377.3,
-      340.8,
+      373.5,
+      362.7,
       0.0,
       0.0
     ],
@@ -191,20 +191,20 @@
       },
       {
         "category": "Forest Fire",
-        "count": 19,
-        "percentage": 76.0,
-        "total_frp": 1887.2,
-        "avg_frp": 99.3,
-        "avg_brightness": 377.3,
+        "count": 17,
+        "percentage": 81.0,
+        "total_frp": 1779.4,
+        "avg_frp": 104.7,
+        "avg_brightness": 373.5,
         "color": "#27ae60"
       },
       {
         "category": "Agricultural Burning",
-        "count": 6,
-        "percentage": 24.0,
-        "total_frp": 134.1,
-        "avg_frp": 22.3,
-        "avg_brightness": 340.8,
+        "count": 4,
+        "percentage": 19.0,
+        "total_frp": 163.2,
+        "avg_frp": 40.8,
+        "avg_brightness": 362.7,
         "color": "#f1c40f"
       },
       {
@@ -232,22 +232,22 @@
       "2026-12-29 00:00:00"
     ],
     "counts": [
-      25
+      21
     ],
     "cumulative_counts": [
-      25
+      21
     ],
     "total_frp": [
-      2021.3
+      1942.6
     ],
     "avg_frp": [
-      80.9
+      92.5
     ],
     "industrial_counts": [
       0
     ],
     "vegetation_counts": [
-      25
+      21
     ],
     "hourly_labels": [
       "00:00",
@@ -277,7 +277,6 @@
     ],
     "hourly_counts": [
       0,
-      25,
       0,
       0,
       0,
@@ -291,6 +290,7 @@
       0,
       0,
       0,
+      21,
       0,
       0,
       0,
@@ -304,42 +304,59 @@
   },
   "top_facilities": [
     {
-      "name": "Korba STPP",
-      "facility_type": "Thermal Power Plant",
+      "name": "Singrauli Coalfield",
+      "facility_type": "Mining",
       "fire_count": 1,
       "count_500m": 0,
       "count_1km": 0,
       "count_2km": 0,
       "count_5km": 1,
-      "min_distance_km": 4.23,
-      "max_frp": 57.6,
-      "total_frp": 57.6,
-      "latitude": 22.3595,
-      "longitude": 82.7501,
-      "avg_frp": 57.6,
+      "min_distance_km": 2.61,
+      "max_frp": 74.0,
+      "total_frp": 74.0,
+      "latitude": 24.0996,
+      "longitude": 82.6373,
+      "avg_frp": 74.0,
+      "risk_level": "SURVEILLANCE",
+      "risk_badge_class": "bg-secondary"
+    },
+    {
+      "name": "Jamnagar Refinery (Reliance)",
+      "facility_type": "Oil Refinery",
+      "fire_count": 1,
+      "count_500m": 0,
+      "count_1km": 0,
+      "count_2km": 0,
+      "count_5km": 1,
+      "min_distance_km": 2.27,
+      "max_frp": 113.7,
+      "total_frp": 113.7,
+      "latitude": 22.4707,
+      "longitude": 70.0577,
+      "avg_frp": 113.7,
       "risk_level": "SURVEILLANCE",
       "risk_badge_class": "bg-secondary"
     }
   ],
   "regional": {
-    "total_detections": 25,
+    "total_detections": 21,
     "industrial_fire_count": 0,
     "industrial_exposure_rate": 0.0,
-    "avg_frp": 80.9,
-    "peak_frp": 180.5,
-    "avg_brightness": 368.5,
-    "peak_brightness": 415.8,
-    "high_confidence_count": 14,
-    "high_confidence_rate": 56.0,
-    "daytime_count": 0,
-    "nighttime_count": 25,
-    "day_percentage": 0.0,
+    "avg_frp": 92.5,
+    "peak_frp": 158.8,
+    "avg_brightness": 371.4,
+    "peak_brightness": 421.1,
+    "high_confidence_count": 15,
+    "high_confidence_rate": 71.4,
+    "daytime_count": 21,
+    "nighttime_count": 0,
+    "day_percentage": 100.0,
     "quadrants": [
       {
         "region": "North-East Zone",
-        "fire_count": 9,
+        "fire_count": 7,
         "industrial_count": 0,
-        "avg_frp": 73.5,
+        "avg_frp": 67.8,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       },
@@ -347,47 +364,47 @@
         "region": "North-West Zone",
         "fire_count": 4,
         "industrial_count": 0,
-        "avg_frp": 40.8,
-        "dominant_type": "Agricultural Burning",
+        "avg_frp": 105.5,
+        "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       },
       {
         "region": "South-East Zone",
         "fire_count": 4,
         "industrial_count": 0,
-        "avg_frp": 101.5,
+        "avg_frp": 85.1,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       },
       {
         "region": "South-West Zone",
-        "fire_count": 8,
+        "fire_count": 6,
         "industrial_count": 0,
-        "avg_frp": 98.9,
+        "avg_frp": 117.6,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       }
     ]
   },
   "regional_summary": {
-    "total_detections": 25,
+    "total_detections": 21,
     "industrial_fire_count": 0,
     "industrial_exposure_rate": 0.0,
-    "avg_frp": 80.9,
-    "peak_frp": 180.5,
-    "avg_brightness": 368.5,
-    "peak_brightness": 415.8,
-    "high_confidence_count": 14,
-    "high_confidence_rate": 56.0,
-    "daytime_count": 0,
-    "nighttime_count": 25,
-    "day_percentage": 0.0,
+    "avg_frp": 92.5,
+    "peak_frp": 158.8,
+    "avg_brightness": 371.4,
+    "peak_brightness": 421.1,
+    "high_confidence_count": 15,
+    "high_confidence_rate": 71.4,
+    "daytime_count": 21,
+    "nighttime_count": 0,
+    "day_percentage": 100.0,
     "quadrants": [
       {
         "region": "North-East Zone",
-        "fire_count": 9,
+        "fire_count": 7,
         "industrial_count": 0,
-        "avg_frp": 73.5,
+        "avg_frp": 67.8,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       },
@@ -395,23 +412,23 @@
         "region": "North-West Zone",
         "fire_count": 4,
         "industrial_count": 0,
-        "avg_frp": 40.8,
-        "dominant_type": "Agricultural Burning",
+        "avg_frp": 105.5,
+        "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       },
       {
         "region": "South-East Zone",
         "fire_count": 4,
         "industrial_count": 0,
-        "avg_frp": 101.5,
+        "avg_frp": 85.1,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       },
       {
         "region": "South-West Zone",
-        "fire_count": 8,
+        "fire_count": 6,
         "industrial_count": 0,
-        "avg_frp": 98.9,
+        "avg_frp": 117.6,
         "dominant_type": "Forest Fire",
         "risk_status": "NORMAL"
       }
