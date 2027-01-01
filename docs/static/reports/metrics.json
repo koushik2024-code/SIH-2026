@@ -1,20 +1,20 @@
 {
-  "total_fires": 23,
-  "avg_brightness": 370.3,
-  "avg_frp": 77.9,
-  "high_confidence": 15,
+  "total_fires": 32,
+  "avg_brightness": 365.8,
+  "avg_frp": 79.0,
+  "high_confidence": 22,
   "industrial_count": 0,
-  "daytime_fires": 0,
-  "nighttime_fires": 23,
+  "daytime_fires": 32,
+  "nighttime_fires": 0,
   "fire_type_distribution": {
-    "Forest Fire": 19,
-    "Agricultural Burning": 4
+    "Forest Fire": 26,
+    "Agricultural Burning": 6
   },
   "nearest_facility_distribution": {
-    "oil_refinery": 7,
-    "thermal_power_plant": 7,
-    "mining": 5,
-    "gas_flare": 4
+    "oil_refinery": 12,
+    "thermal_power_plant": 12,
+    "mining": 6,
+    "gas_flare": 2
   },
   "date_range": {
     "start": "2027-01-01 00:00:00",
